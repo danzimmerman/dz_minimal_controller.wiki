@@ -4,7 +4,9 @@ This was a debugging effort for a shareable minimal reproduction of a ROS2 Contr
  * PickNik's `generate_parameter_library`
  * GMock testing
 
-💡The issues I had below were solved ultimately by upgrading my dependencies to newer versions. This works now.
+~💡The issues I had below were solved ultimately by upgrading my dependencies to newer versions. This works now.~
+
+See https://github.com/danzimmerman/dz_minimal_controller/issues/3 for outstanding issues.
 
 ---
 
